@@ -1,0 +1,37 @@
+.create-service-ticket-form {
+  padding: 1rem;
+}
+
+.create-service-ticket-form ion-item {
+  --padding-start: 0;
+  margin-bottom: 1rem;
+}
+
+.create-service-ticket-form ion-label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.create-service-ticket-form ion-button {
+  margin-top: 1.5rem;
+}
+
+.file-upload-container {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.selected-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0 1rem;
+}
+
+.selected-files ion-chip {
+  cursor: pointer;
+}
+
+.selected-files ion-chip ion-icon {
+  cursor: pointer;
+}

@@ -1,0 +1,79 @@
+.attendance-tracker {
+  margin: 1rem;
+}
+
+.attendance-status {
+  margin: 1rem 0;
+}
+
+.status-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--ion-color-light);
+  border-radius: 8px;
+}
+
+.status-item ion-icon {
+  font-size: 2rem;
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+.status-item h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.9rem;
+  color: var(--ion-color-medium);
+}
+
+.status-item p {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ion-color-dark);
+}
+
+.work-duration {
+  text-align: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--ion-color-primary-tint), var(--ion-color-primary));
+  border-radius: 12px;
+  color: white;
+  margin-top: 1rem;
+}
+
+.work-duration h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.work-duration h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.no-attendance {
+  text-align: center;
+  padding: 2rem;
+  color: var(--ion-color-medium);
+}
+
+.no-attendance ion-icon {
+  margin-bottom: 1rem;
+}
+
+.action-buttons {
+  margin-top: 1.5rem;
+}
+
+.completed-badge {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  text-align: center;
+}

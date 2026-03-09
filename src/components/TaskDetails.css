@@ -1,0 +1,118 @@
+.task-details-content {
+  --padding-top: 1rem;
+  --padding-bottom: 1rem;
+}
+
+.task-details {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.task-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.task-header-section h1 {
+  margin: 0;
+  color: var(--ion-color-primary);
+  font-size: 1.2rem;
+}
+
+.badges-group {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.task-details h2 {
+  margin: 0.5rem 0 1rem 0;
+  font-size: 1.5rem;
+}
+
+.task-description {
+  color: var(--ion-color-medium);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.info-item ion-icon {
+  font-size: 1.5rem;
+  color: var(--ion-color-primary);
+  margin-top: 0.25rem;
+}
+
+.info-item small {
+  display: block;
+  color: var(--ion-color-medium);
+  font-size: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.info-item p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.progress-update-form,
+.comment-form {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--ion-color-light);
+}
+
+.progress-updates,
+.comments-list {
+  margin-top: 1.5rem;
+}
+
+.progress-updates h4 {
+  margin-bottom: 1rem;
+  color: var(--ion-color-primary);
+}
+
+.progress-update-item,
+.comment-item {
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: var(--ion-color-light);
+  border-radius: 8px;
+  border-left: 3px solid var(--ion-color-primary);
+}
+
+.progress-update-item .update-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.progress-update-item p,
+.comment-item p {
+  margin: 0.5rem 0;
+  line-height: 1.5;
+}
+
+.progress-update-item small,
+.comment-item small {
+  color: var(--ion-color-medium);
+  font-size: 0.8rem;
+}
+
+.comment-item strong {
+  color: var(--ion-color-primary);
+}

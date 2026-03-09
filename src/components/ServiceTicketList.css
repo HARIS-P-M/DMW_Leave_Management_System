@@ -1,0 +1,71 @@
+.service-ticket-list {
+  padding: 1rem;
+}
+
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.no-tickets {
+  text-align: center;
+  padding: 2rem;
+  color: var(--ion-color-medium);
+}
+
+.tickets-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.ticket-card {
+  margin: 0;
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-number {
+  font-size: 1rem;
+  color: var(--ion-color-primary);
+}
+
+.machine-info {
+  color: var(--ion-color-medium);
+  font-size: 0.9rem;
+  margin: 0.5rem 0;
+}
+
+.ticket-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ticket-details {
+  padding: 1rem;
+}
+
+.detail-section {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ion-color-light);
+}
+
+.detail-section h4 {
+  margin-bottom: 0.5rem;
+  color: var(--ion-color-primary);
+}
+
+.detail-section p {
+  margin: 0.25rem 0;
+}

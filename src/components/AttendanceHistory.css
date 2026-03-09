@@ -1,0 +1,99 @@
+.attendance-history {
+  padding: 1rem;
+}
+
+.stats-card {
+  margin-bottom: 1rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 1rem;
+  text-align: center;
+}
+
+.stat-item h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.stat-item p {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.85rem;
+  color: var(--ion-color-medium);
+}
+
+.no-records {
+  text-align: center;
+  padding: 2rem;
+  color: var(--ion-color-medium);
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.record-card {
+  margin: 0;
+}
+
+.record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.record-date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.record-date ion-icon {
+  color: var(--ion-color-primary);
+}
+
+.record-details {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.time-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.time-info ion-icon {
+  font-size: 1.5rem;
+}
+
+.time-info small {
+  display: block;
+  color: var(--ion-color-medium);
+  font-size: 0.75rem;
+}
+
+.time-info p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.duration-info {
+  padding: 0.5rem 1rem;
+  background: var(--ion-color-light);
+  border-radius: 6px;
+}
+
+.late-badge {
+  margin-left: auto;
+}

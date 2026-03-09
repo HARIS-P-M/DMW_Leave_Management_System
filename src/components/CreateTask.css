@@ -1,0 +1,17 @@
+.create-task-form {
+  padding: 1rem;
+}
+
+.create-task-form ion-item {
+  --padding-start: 0;
+  margin-bottom: 1rem;
+}
+
+.create-task-form ion-label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.create-task-form ion-button {
+  margin-top: 1.5rem;
+}
