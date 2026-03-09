@@ -23,6 +23,7 @@ import SideNavigation from '../components/SideNavigation';
 import ProfileSection from '../components/ProfileSection';
 import LeaveApplicationForm from '../components/LeaveApplicationForm';
 import AppliedLeaves from '../components/AppliedLeaves';
+<<<<<<< HEAD
 import CreateServiceTicket from '../components/CreateServiceTicket';
 import ServiceTicketList from '../components/ServiceTicketList';
 import AttendanceTracker from '../components/AttendanceTracker';
@@ -30,16 +31,23 @@ import AttendanceHistory from '../components/AttendanceHistory';
 import TaskList from '../components/TaskList';
 import TaskDetails from '../components/TaskDetails';
 import { Task } from '../types';
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 import './EmployeeDashboard.css';
 
 const EmployeeDashboard: React.FC = () => {
   const { user } = useAuth();
   const history = useHistory();
 
+<<<<<<< HEAD
   const [activeSection, setActiveSection] = useState<'profile' | 'apply-leave' | 'applied-leaves' | 'dashboard' | 'create-ticket' | 'my-tickets' | 'attendance-tracker' | 'attendance-history' | 'my-tasks'>('apply-leave');
   const [myLeaves, setMyLeaves] = useState<Leave[]>([]);
   const [selectedTask, setSelectedTask] = useState<Task | null>(null);
   const [showTaskDetails, setShowTaskDetails] = useState(false);
+=======
+  const [activeSection, setActiveSection] = useState<'profile' | 'apply-leave' | 'applied-leaves' | 'dashboard'>('apply-leave');
+  const [myLeaves, setMyLeaves] = useState<Leave[]>([]);
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const [loading, setLoading] = useState(false);
   const [showToast, setShowToast] = useState(false);
   const [toastMessage, setToastMessage] = useState('');
@@ -96,6 +104,7 @@ const EmployeeDashboard: React.FC = () => {
     setActiveSection('applied-leaves');
   };
 
+<<<<<<< HEAD
   const handleTaskClick = (task: Task) => {
     setSelectedTask(task);
     setShowTaskDetails(true);
@@ -107,6 +116,8 @@ const EmployeeDashboard: React.FC = () => {
     setActiveSection('my-tasks');
   };
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const renderContent = () => {
     switch (activeSection) {
       case 'profile':
@@ -160,6 +171,7 @@ const EmployeeDashboard: React.FC = () => {
           </div>
         );
       
+<<<<<<< HEAD
       case 'create-ticket':
         return <CreateServiceTicket onTicketCreated={loadLeaves} />;
       
@@ -177,6 +189,10 @@ const EmployeeDashboard: React.FC = () => {
       
       default:
         return null;
+=======
+      default:
+        return <LeaveApplicationForm onSuccess={handleLeaveSubmitSuccess} />;
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
     }
   };
 
@@ -198,6 +214,7 @@ const EmployeeDashboard: React.FC = () => {
           </IonToolbar>
         </IonHeader>
         
+<<<<<<< HEAD
         <IonContent className="employee-dashboard-content" scrollY={true}>
           {renderContent()}
 
@@ -209,6 +226,11 @@ const EmployeeDashboard: React.FC = () => {
             onUpdate={handleTaskUpdate}
           />
 
+=======
+        <IonContent className="employee-dashboard-content">
+          {renderContent()}
+
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
           <IonLoading isOpen={loading} message="Loading..." />
           
           <IonToast

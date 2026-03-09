@@ -88,6 +88,7 @@ const AppliedLeaves: React.FC<AppliedLeavesProps> = ({ leaves, onDelete }) => {
                       </IonChip>
                     </div>
 
+<<<<<<< HEAD
                     {leave.shift && leave.shift.length > 0 && (
                       <div className="leave-info-row">
                         <span className="info-label">Shift/Duration:</span>
@@ -101,6 +102,8 @@ const AppliedLeaves: React.FC<AppliedLeavesProps> = ({ leaves, onDelete }) => {
                       </div>
                     )}
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                     <div className="leave-info-row">
                       <IonIcon icon={timeOutline} className="info-icon" />
                       <span className="info-label">Applied:</span>

@@ -1,6 +1,9 @@
 import mongoose from 'mongoose';
 import bcrypt from 'bcryptjs';
+<<<<<<< HEAD
 import crypto from 'crypto';
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 
 const employeeSchema = new mongoose.Schema(
   {
@@ -49,13 +52,18 @@ const employeeSchema = new mongoose.Schema(
     },
     role: {
       type: String,
+<<<<<<< HEAD
       enum: ['employee', 'manager', 'hr'],
+=======
+      enum: ['employee', 'hr'],
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
       default: 'employee',
     },
     isActive: {
       type: Boolean,
       default: true,
     },
+<<<<<<< HEAD
     googleId: {
       type: String,
       unique: true,
@@ -76,6 +84,8 @@ const employeeSchema = new mongoose.Schema(
     resetPasswordExpire: {
       type: Date,
     },
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   },
   {
     timestamps: true,
@@ -96,6 +106,7 @@ employeeSchema.methods.matchPassword = async function (enteredPassword) {
   return await bcrypt.compare(enteredPassword, this.password);
 };
 
+<<<<<<< HEAD
 // Generate password reset token
 employeeSchema.methods.getResetPasswordToken = function () {
   // Generate token
@@ -113,6 +124,8 @@ employeeSchema.methods.getResetPasswordToken = function () {
   return resetToken;
 };
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 const Employee = mongoose.model('Employee', employeeSchema);
 
 export default Employee;

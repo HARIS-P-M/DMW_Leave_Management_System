@@ -12,27 +12,47 @@
     "lint": "eslint"
   },
   "dependencies": {
+<<<<<<< HEAD
     "@capacitor/android": "7.4.5",
     "@capacitor/app": "7.0.0",
     "@capacitor/core": "7.4.5",
     "@capacitor/haptics": "7.0.0",
     "@capacitor/keyboard": "7.0.0",
     "@capacitor/status-bar": "7.0.0",
+=======
+    "@capacitor/android": "8.0.2",
+    "@capacitor/app": "8.0.0",
+    "@capacitor/core": "8.0.2",
+    "@capacitor/haptics": "8.0.0",
+    "@capacitor/ios": "8.0.2",
+    "@capacitor/keyboard": "8.0.0",
+    "@capacitor/status-bar": "8.0.0",
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
     "@ionic/react": "^8.5.0",
     "@ionic/react-router": "^8.5.0",
     "@types/react-router": "^5.1.20",
     "@types/react-router-dom": "^5.3.3",
     "axios": "^1.13.4",
+<<<<<<< HEAD
     "esbuild": "^0.27.3",
     "ionicons": "^7.4.0",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "react-easy-crop": "^5.5.6",
+=======
+    "ionicons": "^7.4.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
     "react-router": "^5.3.4",
     "react-router-dom": "^5.3.4"
   },
   "devDependencies": {
+<<<<<<< HEAD
     "@capacitor/cli": "7.4.5",
+=======
+    "@capacitor/cli": "8.0.2",
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
     "@testing-library/dom": ">=7.21.4",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^16.2.0",

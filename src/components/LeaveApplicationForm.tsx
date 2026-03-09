@@ -45,11 +45,16 @@ const LeaveApplicationForm: React.FC<LeaveApplicationFormProps> = ({ onSuccess }
   });
 
   const sessionHours = [
+<<<<<<< HEAD
     'Morning Shift',
     'Evening Shift',
     'Night Shift',
     'Half Day',
     'Full Day'
+=======
+    '1st Hour', '2nd Hour', '3rd Hour', '4th Hour', '5th Hour',
+    '6th Hour', '7th Hour', '8th Hour', '9th Hour'
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   ];
 
   const calculateDays = () => {
@@ -113,7 +118,10 @@ const LeaveApplicationForm: React.FC<LeaveApplicationFormProps> = ({ onSuccess }
       endDate: formData.dayType === 'multi' && formData.toDate ? formData.toDate : formData.fromDate,
       numberOfDays,
       reason: formData.description || formData.reason,
+<<<<<<< HEAD
       shift: formData.session,
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
     };
 
     setLoading(true);
@@ -235,6 +243,7 @@ const LeaveApplicationForm: React.FC<LeaveApplicationFormProps> = ({ onSuccess }
             {formData.dayType === 'single' && (
               <IonRow>
                 <IonCol size="12">
+<<<<<<< HEAD
                   <IonLabel className="form-label section-label">SHIFT/DURATION <span className="optional">(Optional - Select applicable shift)</span></IonLabel>
                   <div className="session-grid">
                     {sessionHours.map((shift) => (
@@ -244,6 +253,17 @@ const LeaveApplicationForm: React.FC<LeaveApplicationFormProps> = ({ onSuccess }
                           onIonChange={() => handleSessionToggle(shift)}
                         />
                         <IonLabel className="session-label">{shift}</IonLabel>
+=======
+                  <IonLabel className="form-label section-label">SESSION <span className="optional">(Optional for hourly leave)</span></IonLabel>
+                  <div className="session-grid">
+                    {sessionHours.map((hour) => (
+                      <div key={hour} className="session-checkbox">
+                        <IonCheckbox
+                          checked={formData.session.includes(hour)}
+                          onIonChange={() => handleSessionToggle(hour)}
+                        />
+                        <IonLabel className="session-label">{hour}</IonLabel>
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                       </div>
                     ))}
                   </div>
@@ -261,7 +281,11 @@ const LeaveApplicationForm: React.FC<LeaveApplicationFormProps> = ({ onSuccess }
                   <IonInput
                     value={formData.reason}
                     placeholder="Brief reason for leave"
+<<<<<<< HEAD
                     onIonInput={(e) => setFormData({ ...formData, reason: e.detail.value || '' })}
+=======
+                    onIonChange={(e) => setFormData({ ...formData, reason: e.detail.value || '' })}
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                     className="form-input"
                   />
                 </IonItem>
@@ -280,7 +304,11 @@ const LeaveApplicationForm: React.FC<LeaveApplicationFormProps> = ({ onSuccess }
                     placeholder="Detailed description..."
                     rows={4}
                     maxlength={500}
+<<<<<<< HEAD
                     onIonInput={(e) => setFormData({ ...formData, description: e.detail.value || '' })}
+=======
+                    onIonChange={(e) => setFormData({ ...formData, description: e.detail.value || '' })}
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                     className="form-textarea"
                   />
                   <p className="char-count">You have {500 - (formData.description?.length || 0)} chars left</p>

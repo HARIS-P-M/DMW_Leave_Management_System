@@ -14,7 +14,10 @@ export interface Leave {
   startDate: string;
   endDate: string;
   numberOfDays: number;
+<<<<<<< HEAD
   shift?: string[];
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   reason: string;
   status: 'Pending' | 'Approved' | 'Rejected';
   hrComments?: string;
@@ -34,7 +37,10 @@ export interface LeaveApplication {
   endDate: string;
   numberOfDays: number;
   reason: string;
+<<<<<<< HEAD
   shift?: string[];
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 }
 
 export interface LeaveStats {

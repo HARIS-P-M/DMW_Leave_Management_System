@@ -110,6 +110,7 @@
   transform: translateY(-2px);
 }
 
+<<<<<<< HEAD
 /* Google Sign Up Button */
 .google-signup-button {
   --border-color: #ff6600;
@@ -125,6 +126,8 @@
   --background: rgba(255, 102, 0, 0.05);
 }
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 /* Login Link */
 .login-link {
   text-align: center;
@@ -217,6 +220,7 @@ ion-loading {
 ion-toast {
   --border-radius: 12px;
 }
+<<<<<<< HEAD
 
 /* Password Field Wrapper */
 .password-field-wrapper {
@@ -279,4 +283,9 @@ ion-toast {
 .password-toggle-button ion-icon {
   font-size: 22px;
   pointer-events: none;
+=======
+.toggle-password-icon {
+  cursor: pointer;
+  color: var(--ion-color-medium);
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 }

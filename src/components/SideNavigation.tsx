@@ -13,7 +13,10 @@ import {
   IonAvatar,
   IonCard,
   IonCardContent,
+<<<<<<< HEAD
   IonButton,
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 } from '@ionic/react';
 import {
   personOutline,
@@ -23,11 +26,14 @@ import {
   addCircleOutline,
   listOutline,
   peopleOutline,
+<<<<<<< HEAD
   gitPullRequestOutline,
   constructOutline,
   timeOutline,
   checkmarkDoneOutline,
   clipboardOutline,
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 } from 'ionicons/icons';
 import { useAuth } from '../context/AuthContext';
 import { useHistory } from 'react-router-dom';
@@ -111,6 +117,7 @@ const SideNavigation: React.FC<SideNavigationProps> = ({ contentId, activeSectio
             <h3 className="profile-name">{user?.name}</h3>
             <p className="profile-id">ID: {user?.employeeId}</p>
             <p className="profile-role">{user?.role === 'hr' ? 'HR Manager' : 'Employee'}</p>
+<<<<<<< HEAD
             <IonButton
               expand="block"
               fill="clear"
@@ -122,6 +129,8 @@ const SideNavigation: React.FC<SideNavigationProps> = ({ contentId, activeSectio
               <IonIcon icon={logOutOutline} slot="start" />
               Logout
             </IonButton>
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
           </IonCardContent>
         </IonCard>
 
@@ -177,6 +186,7 @@ const SideNavigation: React.FC<SideNavigationProps> = ({ contentId, activeSectio
                   <IonLabel>Dashboard</IonLabel>
                 </IonItem>
               </IonMenuToggle>
+<<<<<<< HEAD
 
               {/* Service Tickets Section */}
               <IonItem className="nav-section-header">
@@ -247,6 +257,8 @@ const SideNavigation: React.FC<SideNavigationProps> = ({ contentId, activeSectio
                   <IonLabel>My Tasks</IonLabel>
                 </IonItem>
               </IonMenuToggle>
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
             </>
           )}
 
@@ -289,6 +301,7 @@ const SideNavigation: React.FC<SideNavigationProps> = ({ contentId, activeSectio
                   <IonLabel>Leave Requests</IonLabel>
                 </IonItem>
               </IonMenuToggle>
+<<<<<<< HEAD
 
               <IonMenuToggle autoHide={false}>
                 <IonItem
@@ -372,6 +385,21 @@ const SideNavigation: React.FC<SideNavigationProps> = ({ contentId, activeSectio
               </IonMenuToggle>
             </>
           )}
+=======
+            </>
+          )}
+
+          <IonMenuToggle autoHide={false}>
+            <IonItem
+              button
+              className="nav-item logout-item"
+              onClick={handleLogout}
+            >
+              <IonIcon icon={logOutOutline} slot="start" color="danger" />
+              <IonLabel color="danger">Logout</IonLabel>
+            </IonItem>
+          </IonMenuToggle>
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
         </IonList>
       </IonContent>
     </IonMenu>

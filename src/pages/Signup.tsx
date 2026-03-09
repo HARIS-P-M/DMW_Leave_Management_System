@@ -25,10 +25,15 @@ import {
   idCardOutline,
   eyeOutline,
   eyeOffOutline,
+<<<<<<< HEAD
   logoGoogle,
 } from 'ionicons/icons';
 import { useHistory, useLocation } from 'react-router-dom';
 import { Capacitor } from '@capacitor/core';
+=======
+} from 'ionicons/icons';
+import { useHistory } from 'react-router-dom';
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 import { authService } from '../api/authService';
 import { useAuth } from '../context/AuthContext';
 import './Login.css';
@@ -36,11 +41,16 @@ import './Signup.css';
 
 const Signup: React.FC = () => {
   const history = useHistory();
+<<<<<<< HEAD
   const location = useLocation();
   const { login } = useAuth();
 
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
+=======
+  const { login } = useAuth();
+
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const [formData, setFormData] = useState({
     employeeId: '',
     name: '',
@@ -54,12 +64,17 @@ const Signup: React.FC = () => {
   });
 
   const [showPassword, setShowPassword] = useState(false);
+<<<<<<< HEAD
+=======
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const [showDatePicker, setShowDatePicker] = useState(false);
 
   const [loading, setLoading] = useState(false);
   const [showToast, setShowToast] = useState(false);
   const [toastMessage, setToastMessage] = useState('');
 
+<<<<<<< HEAD
   // Check for OAuth error in URL
   React.useEffect(() => {
     const params = new URLSearchParams(location.search);
@@ -70,16 +85,21 @@ const Signup: React.FC = () => {
     }
   }, [location]);
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const handleChange = (field: string, value: string) => {
     setFormData({ ...formData, [field]: value });
   };
 
+<<<<<<< HEAD
   const handleGoogleSignup = () => {
     // Redirect to backend Google OAuth endpoint
     const backendUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
     window.location.href = `${backendUrl}/auth/google`;
   };
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const handleSignup = async (e: React.FormEvent) => {
     e.preventDefault();
 
@@ -157,7 +177,11 @@ const Signup: React.FC = () => {
 
   return (
     <IonPage>
+<<<<<<< HEAD
       <IonContent className="ion-padding" scrollY={true}>
+=======
+      <IonContent className="ion-padding">
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
         <div className="login-container">
           <div className="logo-container">
             <img src="/dmwindia_logo.jpg" alt="DMW Logo" className="company-logo" />
@@ -212,6 +236,7 @@ const Signup: React.FC = () => {
                 </IonItem>
 
                 {/* Password with eye icon */}
+<<<<<<< HEAD
                 <div className="password-field-wrapper">
                   <IonItem lines="none" className="input-item password-item">
                     <IonIcon icon={lockClosedOutline} slot="start" className="input-icon" />
@@ -258,6 +283,46 @@ const Signup: React.FC = () => {
                     <IonIcon icon={showConfirmPassword ? eyeOffOutline : eyeOutline} />
                   </button>
                 </div>
+=======
+                <IonItem lines="none" className="input-item">
+                  <IonIcon icon={lockClosedOutline} slot="start" className="input-icon" />
+                  <IonLabel position="stacked" className="input-label">Password</IonLabel>
+                  <IonInput
+                    type={showPassword ? 'text' : 'password'}
+                    value={formData.password}
+                    onIonChange={(e) => handleChange('password', e.detail.value || '')}
+                    required
+                    className="custom-input"
+                    placeholder="Minimum 6 characters"
+                  />
+                  <IonIcon
+                    slot="end"
+                    icon={showPassword ? eyeOffOutline : eyeOutline}
+                    className="toggle-password-icon"
+                    onClick={() => setShowPassword((v) => !v)}
+                  />
+                </IonItem>
+
+                {/* Confirm Password with eye icon */}
+                <IonItem lines="none" className="input-item">
+                  <IonIcon icon={lockClosedOutline} slot="start" className="input-icon" />
+                  <IonLabel position="stacked" className="input-label">Confirm Password</IonLabel>
+                  <IonInput
+                    type={showConfirmPassword ? 'text' : 'password'}
+                    value={formData.confirmPassword}
+                    onIonChange={(e) => handleChange('confirmPassword', e.detail.value || '')}
+                    required
+                    className="custom-input"
+                    placeholder="Re-enter password"
+                  />
+                  <IonIcon
+                    slot="end"
+                    icon={showConfirmPassword ? eyeOffOutline : eyeOutline}
+                    className="toggle-password-icon"
+                    onClick={() => setShowConfirmPassword((v) => !v)}
+                  />
+                </IonItem>
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 
                 <IonItem lines="none" className="input-item">
                   <IonIcon icon={briefcaseOutline} slot="start" className="input-icon" />
@@ -323,6 +388,7 @@ const Signup: React.FC = () => {
                   Sign Up
                 </IonButton>
 
+<<<<<<< HEAD
                 <div className="divider">
                   <span>OR</span>
                 </div>
@@ -340,6 +406,8 @@ const Signup: React.FC = () => {
                   </IonButton>
                 )}
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                 <div className="login-link">
                   <IonText color="medium">
                     Already have an account?{' '}
@@ -355,7 +423,11 @@ const Signup: React.FC = () => {
 
         {/* Date picker modal */}
         <IonModal isOpen={showDatePicker} onDidDismiss={() => setShowDatePicker(false)}>
+<<<<<<< HEAD
           <IonContent className="ion-padding" scrollY={true}>
+=======
+          <IonContent className="ion-padding">
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
             <IonDatetime
               presentation="date"
               value={formData.joiningDate}

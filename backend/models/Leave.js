@@ -24,11 +24,14 @@ const leaveSchema = new mongoose.Schema(
       type: Number,
       required: true,
     },
+<<<<<<< HEAD
     shift: {
       type: [String],
       enum: ['Morning Shift', 'Evening Shift', 'Night Shift', 'Half Day', 'Full Day'],
       default: [],
     },
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
     reason: {
       type: String,
       required: [true, 'Reason is required'],

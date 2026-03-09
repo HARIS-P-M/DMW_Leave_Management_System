@@ -10,10 +10,13 @@ export default defineConfig({
     react(),
     legacy()
   ],
+<<<<<<< HEAD
   server: {
     host: '0.0.0.0',
     port: 5173,
   },
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   test: {
     globals: true,
     environment: 'jsdom',

@@ -31,6 +31,7 @@ import { employeeService, Employee } from '../api/employeeService';
 import { leaveService, Leave } from '../api/leaveService';
 import SideNavigation from '../components/SideNavigation';
 import ProfileSection from '../components/ProfileSection';
+<<<<<<< HEAD
 import ProfileChangeRequests from '../components/ProfileChangeRequests';
 import ServiceTicketList from '../components/ServiceTicketList';
 import AttendanceTracker from '../components/AttendanceTracker';
@@ -39,17 +40,25 @@ import CreateTask from '../components/CreateTask';
 import TaskList from '../components/TaskList';
 import TaskDetails from '../components/TaskDetails';
 import { Task } from '../types';
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 import './HRDashboard.css';
 
 const HRDashboard: React.FC = () => {
   const { user } = useAuth();
   const history = useHistory();
   
+<<<<<<< HEAD
   const [activeSection, setActiveSection] = useState<'profile' | 'overview' | 'employees' | 'leaves' | 'requests' | 'all-tickets' | 'attendance-tracker' | 'all-attendance' | 'create-task' | 'all-tasks'>('overview');
   const [employees, setEmployees] = useState<Employee[]>([]);
   const [leaves, setLeaves] = useState<Leave[]>([]);
   const [selectedTask, setSelectedTask] = useState<Task | null>(null);
   const [showTaskDetails, setShowTaskDetails] = useState(false);
+=======
+  const [activeSection, setActiveSection] = useState<'profile' | 'overview' | 'employees' | 'leaves'>('overview');
+  const [employees, setEmployees] = useState<Employee[]>([]);
+  const [leaves, setLeaves] = useState<Leave[]>([]);
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const [loading, setLoading] = useState(false);
   const [showToast, setShowToast] = useState(false);
   const [toastMessage, setToastMessage] = useState('');
@@ -147,6 +156,7 @@ const HRDashboard: React.FC = () => {
     }
   };
 
+<<<<<<< HEAD
   const handleTaskClick = (task: Task) => {
     setSelectedTask(task);
     setShowTaskDetails(true);
@@ -158,14 +168,19 @@ const HRDashboard: React.FC = () => {
     setActiveSection('all-tasks');
   };
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const renderContent = () => {
     switch (activeSection) {
       case 'profile':
         return <ProfileSection />;
 
+<<<<<<< HEAD
       case 'requests':
         return <ProfileChangeRequests />;
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
       case 'overview':
         return (
           <div className="dashboard-content">
@@ -289,6 +304,7 @@ const HRDashboard: React.FC = () => {
                             >
                               Reject
                             </IonButton>
+<<<<<<< HEAD
       case 'all-tickets':
         return <ServiceTicketList />;
       
@@ -304,6 +320,8 @@ const HRDashboard: React.FC = () => {
       case 'all-tasks':
         return <TaskList onTaskClick={handleTaskClick} showMyTasks={false} />;
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                           </div>
                         )}
                       </IonCardContent>
@@ -338,7 +356,11 @@ const HRDashboard: React.FC = () => {
           </IonToolbar>
         </IonHeader>
         
+<<<<<<< HEAD
         <IonContent className="hr-dashboard-content" scrollY={true}>
+=======
+        <IonContent className="hr-dashboard-content">
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
           {renderContent()}
 
           {/* Leave Action Modal */}
@@ -351,7 +373,11 @@ const HRDashboard: React.FC = () => {
                 </IonButtons>
               </IonToolbar>
             </IonHeader>
+<<<<<<< HEAD
             <IonContent className="ion-padding" scrollY={true}>
+=======
+            <IonContent className="ion-padding">
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
               {selectedLeave && (
                 <>
                   <IonCard>
@@ -386,6 +412,7 @@ const HRDashboard: React.FC = () => {
             </IonContent>
           </IonModal>
 
+<<<<<<< HEAD
           {/* Task Details Modal */}
           <TaskDetails
             task={selectedTask}
@@ -394,6 +421,8 @@ const HRDashboard: React.FC = () => {
             onUpdate={handleTaskUpdate}
           />
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
           <IonLoading isOpen={loading} message="Loading..." />
           
           <IonToast

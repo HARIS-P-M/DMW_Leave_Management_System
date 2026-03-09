@@ -4,7 +4,11 @@ import Employee from '../models/Employee.js';
 // Apply for leave (Employee)
 export const applyLeave = async (req, res) => {
   try {
+<<<<<<< HEAD
     const { leaveType, startDate, endDate, numberOfDays, reason, shift } = req.body;
+=======
+    const { leaveType, startDate, endDate, numberOfDays, reason } = req.body;
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 
     const leave = await Leave.create({
       employeeId: req.user._id,
@@ -13,7 +17,10 @@ export const applyLeave = async (req, res) => {
       endDate,
       numberOfDays,
       reason,
+<<<<<<< HEAD
       shift: shift || [],
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
       status: 'Pending',
     });
 

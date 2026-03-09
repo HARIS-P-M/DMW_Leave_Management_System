@@ -1,6 +1,7 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import cors from 'cors';
+<<<<<<< HEAD
 import passport from 'passport';
 import session from 'express-session';
 import path from 'path';
@@ -17,10 +18,17 @@ import taskRoutes from './routes/taskRoutes.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+=======
+import connectDB from './config/db.js';
+import authRoutes from './routes/authRoutes.js';
+import employeeRoutes from './routes/employeeRoutes.js';
+import leaveRoutes from './routes/leaveRoutes.js';
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 
 dotenv.config();
 connectDB();
 
+<<<<<<< HEAD
 // Configure Passport
 configurePassport();
 
@@ -31,10 +39,18 @@ app.use(cors({
   origin: process.env.NODE_ENV === 'production' 
     ? ['https://dmw-leave-management-system.vercel.app', 'https://dmw-leave-management-system-w6xv.onrender.com'] 
     : ['http://localhost:5173', 'http://localhost:8100', 'http://localhost:3000', 'http://10.1.34.11:5173', 'capacitor://localhost', 'ionic://localhost', 'http://localhost'],
+=======
+const app = express();
+
+// Enable CORS for all origins (for production, specify your frontend domain)
+app.use(cors({
+  origin: '*',
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization']
 }));
+<<<<<<< HEAD
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
@@ -70,6 +86,18 @@ app.use('/api/tasks', taskRoutes);
 
 app.get('/', (req, res) => {
   res.json({ message: 'DMW CNC Solutions - Employee Management System API' });
+=======
+
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+app.use('/api/auth', authRoutes);
+app.use('/api/employees', employeeRoutes);
+app.use('/api/leaves', leaveRoutes);
+
+app.get('/', (req, res) => {
+  res.json({ message: 'DMW CNC Solutions - Leave Management System API' });
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 });
 
 app.use((err, req, res, next) => {

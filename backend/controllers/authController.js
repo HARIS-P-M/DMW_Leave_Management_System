@@ -1,7 +1,10 @@
 import Employee from '../models/Employee.js';
 import { generateToken } from '../utils/jwt.js';
+<<<<<<< HEAD
 import sendEmail from '../utils/sendEmail.js';
 import crypto from 'crypto';
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 
 // Register new employee
 export const signup = async (req, res) => {
@@ -110,12 +113,18 @@ export const login = async (req, res) => {
 // Get current user profile
 export const getProfile = async (req, res) => {
   try {
+<<<<<<< HEAD
     console.log('Getting profile for user ID:', req.user?._id);
     
     const employee = await Employee.findById(req.user._id);
     
     if (employee) {
       console.log('Profile found for:', employee.email);
+=======
+    const employee = await Employee.findById(req.user._id);
+    
+    if (employee) {
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
       res.json({
         _id: employee._id,
         employeeId: employee.employeeId,
@@ -126,6 +135,7 @@ export const getProfile = async (req, res) => {
         phoneNumber: employee.phoneNumber,
         joiningDate: employee.joiningDate,
         role: employee.role,
+<<<<<<< HEAD
         profileCompleted: employee.profileCompleted !== false, // Default to true if not set
       });
     } else {
@@ -233,10 +243,18 @@ export const forgotPassword = async (req, res) => {
       });
     }
   } catch (error) {
+=======
+      });
+    } else {
+      res.status(404).json({ message: 'Employee not found' });
+    }
+  } catch (error) {
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
     console.error(error);
     res.status(500).json({ message: error.message });
   }
 };
+<<<<<<< HEAD
 
 // Reset Password
 export const resetPassword = async (req, res) => {
@@ -414,3 +432,5 @@ export const completeOAuthProfile = async (req, res) => {
   }
 };
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19

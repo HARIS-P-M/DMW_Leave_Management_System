@@ -56,6 +56,7 @@ http://ionicframework.com/docs/theming/ */
   --ion-color-light-contrast-rgb: 0, 0, 0;
   --ion-color-light-shade: #d7d8da;
   --ion-color-light-tint: #f5f6f9;
+<<<<<<< HEAD
 }
 
 /* Keyboard handling fixes for mobile */
@@ -103,3 +104,6 @@ ion-input input[type="password"]::-webkit-textfield-decoration-container {
   margin-right: 0 !important;
   padding-right: 0 !important;
 }
+=======
+}
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19

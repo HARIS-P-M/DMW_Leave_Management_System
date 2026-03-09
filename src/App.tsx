@@ -3,9 +3,12 @@ import { IonApp, IonRouterOutlet, setupIonicReact } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
+<<<<<<< HEAD
 import ResetPassword from './pages/ResetPassword';
 import GoogleAuthSuccess from './pages/GoogleAuthSuccess';
 import CompleteProfile from './pages/CompleteProfile';
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 import EmployeeDashboard from './pages/EmployeeDashboard';
 import HRDashboard from './pages/HRDashboard';
 import PrivateRoute from './components/PrivateRoute';
@@ -39,9 +42,12 @@ const App: React.FC = () => (
         <IonRouterOutlet>
           <Route exact path="/login" component={Login} />
           <Route exact path="/signup" component={Signup} />
+<<<<<<< HEAD
           <Route exact path="/reset-password/:resetToken" component={ResetPassword} />
           <Route exact path="/auth/google/success" component={GoogleAuthSuccess} />
           <Route exact path="/complete-profile" component={CompleteProfile} />
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
           <PrivateRoute 
             exact 
             path="/employee/dashboard" 

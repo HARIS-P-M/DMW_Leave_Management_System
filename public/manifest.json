@@ -3,6 +3,7 @@
   "name": "My Ionic App",
   "icons": [
     {
+<<<<<<< HEAD
       "src": "../icons/icon-48.webp",
       "type": "image/png",
       "sizes": "48x48",
@@ -43,6 +44,17 @@
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "any maskable"
+=======
+      "src": "assets/icon/favicon.png",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "assets/icon/icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
     }
   ],
   "start_url": ".",

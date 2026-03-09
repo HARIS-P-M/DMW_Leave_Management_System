@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+=======
+import React, { useState, useEffect, useRef } from 'react';
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 import {
   IonCard,
   IonCardHeader,
@@ -13,6 +17,7 @@ import {
   IonRow,
   IonCol,
   IonToast,
+<<<<<<< HEAD
   IonModal,
   IonLoading,
 } from '@ionic/react';
@@ -24,10 +29,19 @@ import './ProfileSection.css';
 
 const ProfileSection: React.FC = () => {
   const { user, updateUser } = useAuth();
+=======
+} from '@ionic/react';
+import { useAuth } from '../context/AuthContext';
+import './ProfileSection.css';
+
+const ProfileSection: React.FC = () => {
+  const { user } = useAuth();
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const [isEditing, setIsEditing] = useState(false);
   const [profilePhoto, setProfilePhoto] = useState<string>('');
   const [showToast, setShowToast] = useState(false);
   const [toastMessage, setToastMessage] = useState('');
+<<<<<<< HEAD
   const [loading, setLoading] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -49,12 +63,18 @@ const ProfileSection: React.FC = () => {
   });
 
   // Load profile photo and initialize editable data from user
+=======
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  // Load profile photo from localStorage on mount
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   useEffect(() => {
     if (user?._id) {
       const savedPhoto = localStorage.getItem(`profilePhoto_${user._id}`);
       if (savedPhoto) {
         setProfilePhoto(savedPhoto);
       }
+<<<<<<< HEAD
       // Initialize editable data
       setEditedData({
         employeeId: user.employeeId || '',
@@ -118,6 +138,11 @@ const ProfileSection: React.FC = () => {
     });
   };
 
+=======
+    }
+  }, [user]);
+
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const handlePhotoClick = () => {
     fileInputRef.current?.click();
   };
@@ -139,6 +164,7 @@ const ProfileSection: React.FC = () => {
         return;
       }
 
+<<<<<<< HEAD
       // Convert to base64 and show crop modal
       const reader = new FileReader();
       reader.onloadend = () => {
@@ -161,11 +187,21 @@ const ProfileSection: React.FC = () => {
         setProfilePhoto(croppedImage);
         if (user?._id) {
           localStorage.setItem(`profilePhoto_${user._id}`, croppedImage);
+=======
+      // Convert to base64 and store
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        const base64String = reader.result as string;
+        setProfilePhoto(base64String);
+        if (user?._id) {
+          localStorage.setItem(`profilePhoto_${user._id}`, base64String);
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
           // Dispatch custom event to notify other components
           window.dispatchEvent(new Event('profilePhotoUpdated'));
           setToastMessage('Profile photo updated successfully');
           setShowToast(true);
         }
+<<<<<<< HEAD
         setShowCropModal(false);
         setImageToCrop('');
         setCrop({ x: 0, y: 0 });
@@ -265,6 +301,13 @@ const ProfileSection: React.FC = () => {
     setIsEditing(false);
   };
 
+=======
+      };
+      reader.readAsDataURL(file);
+    }
+  };
+
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   return (
     <div className="profile-section">
       <IonCard className="profile-main-card">
@@ -305,6 +348,7 @@ const ProfileSection: React.FC = () => {
 
               <IonCol size="12" sizeMd="8">
                 <div className="profile-details">
+<<<<<<< HEAD
                   {user?.employeeId?.startsWith('TEMP') && (
                     <div style={{
                       padding: '12px',
@@ -332,14 +376,28 @@ const ProfileSection: React.FC = () => {
                         Must be exactly 6 digits (e.g., 564567)
                       </small>
                     )}
+=======
+                  <IonItem lines="none" className="profile-detail-item">
+                    <IonLabel position="stacked" className="profile-label">Employee ID</IonLabel>
+                    <IonInput
+                      value={user?.employeeId}
+                      readonly
+                      className="profile-input"
+                    />
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                   </IonItem>
 
                   <IonItem lines="none" className="profile-detail-item">
                     <IonLabel position="stacked" className="profile-label">Full Name</IonLabel>
                     <IonInput
+<<<<<<< HEAD
                       value={editedData.name}
                       readonly={!isEditing}
                       onIonInput={(e) => setEditedData({ ...editedData, name: e.detail.value || '' })}
+=======
+                      value={user?.name}
+                      readonly={!isEditing}
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                       className="profile-input"
                     />
                   </IonItem>
@@ -347,9 +405,14 @@ const ProfileSection: React.FC = () => {
                   <IonItem lines="none" className="profile-detail-item">
                     <IonLabel position="stacked" className="profile-label">Email Address</IonLabel>
                     <IonInput
+<<<<<<< HEAD
                       value={editedData.email}
                       readonly={!isEditing}
                       onIonInput={(e) => setEditedData({ ...editedData, email: e.detail.value || '' })}
+=======
+                      value={user?.email}
+                      readonly={!isEditing}
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                       className="profile-input"
                     />
                   </IonItem>
@@ -357,9 +420,14 @@ const ProfileSection: React.FC = () => {
                   <IonItem lines="none" className="profile-detail-item">
                     <IonLabel position="stacked" className="profile-label">Department</IonLabel>
                     <IonInput
+<<<<<<< HEAD
                       value={editedData.department}
                       readonly={!isEditing}
                       onIonInput={(e) => setEditedData({ ...editedData, department: e.detail.value || '' })}
+=======
+                      value={user?.department}
+                      readonly={!isEditing}
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                       className="profile-input"
                     />
                   </IonItem>
@@ -367,9 +435,14 @@ const ProfileSection: React.FC = () => {
                   <IonItem lines="none" className="profile-detail-item">
                     <IonLabel position="stacked" className="profile-label">Designation</IonLabel>
                     <IonInput
+<<<<<<< HEAD
                       value={editedData.designation}
                       readonly={!isEditing}
                       onIonInput={(e) => setEditedData({ ...editedData, designation: e.detail.value || '' })}
+=======
+                      value={user?.designation}
+                      readonly={!isEditing}
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                       className="profile-input"
                     />
                   </IonItem>
@@ -377,9 +450,14 @@ const ProfileSection: React.FC = () => {
                   <IonItem lines="none" className="profile-detail-item">
                     <IonLabel position="stacked" className="profile-label">Phone Number</IonLabel>
                     <IonInput
+<<<<<<< HEAD
                       value={editedData.phoneNumber}
                       readonly={!isEditing}
                       onIonInput={(e) => setEditedData({ ...editedData, phoneNumber: e.detail.value || '' })}
+=======
+                      value={user?.phoneNumber}
+                      readonly={!isEditing}
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                       className="profile-input"
                     />
                   </IonItem>
@@ -395,15 +473,26 @@ const ProfileSection: React.FC = () => {
 
                   <div className="profile-actions">
                     {!isEditing ? (
+<<<<<<< HEAD
                       <IonButton onClick={() => setIsEditing(true)} disabled={loading}>
+=======
+                      <IonButton onClick={() => setIsEditing(true)}>
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                         Edit Profile
                       </IonButton>
                     ) : (
                       <>
+<<<<<<< HEAD
                         <IonButton color="success" onClick={handleSaveChanges} disabled={loading}>
                           {user?.role === 'hr' ? 'Save Changes' : 'Request Changes'}
                         </IonButton>
                         <IonButton color="medium" fill="outline" onClick={handleCancelEdit} disabled={loading}>
+=======
+                        <IonButton color="success" onClick={() => setIsEditing(false)}>
+                          Save Changes
+                        </IonButton>
+                        <IonButton color="medium" fill="outline" onClick={() => setIsEditing(false)}>
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
                           Cancel
                         </IonButton>
                       </>
@@ -416,6 +505,7 @@ const ProfileSection: React.FC = () => {
         </IonCardContent>
       </IonCard>
 
+<<<<<<< HEAD
       {/* Image Crop Modal */}
       <IonModal isOpen={showCropModal} onDidDismiss={handleCropCancel}>
         <div style={{ 
@@ -498,6 +588,8 @@ const ProfileSection: React.FC = () => {
 
       <IonLoading isOpen={loading} message="Updating profile..." />
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
       <IonToast
         isOpen={showToast}
         onDidDismiss={() => setShowToast(false)}

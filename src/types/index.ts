@@ -42,6 +42,7 @@ export interface AuthResponse {
 
 export interface ApiError {
   message: string;
+<<<<<<< HEAD
 }
 
 // Service Ticket Types
@@ -238,4 +239,6 @@ export interface TaskStats {
   tasksByPriority: Array<{ _id: string; count: number }>;
   tasksByCategory: Array<{ _id: string; count: number }>;
   avgCompletionTimeInDays: string;
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 }

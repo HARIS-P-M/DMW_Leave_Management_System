@@ -33,6 +33,7 @@ export const updateEmployee = async (req, res) => {
     const employee = await Employee.findById(req.params.id);
 
     if (employee) {
+<<<<<<< HEAD
       // Allow updating employeeId only if it's a temporary ID (starts with TEMP)
       if (req.body.employeeId && employee.employeeId.startsWith('TEMP')) {
         // Validate 6-digit format
@@ -54,6 +55,8 @@ export const updateEmployee = async (req, res) => {
         employee.profileCompleted = true; // Mark profile as completed when proper ID is set
       }
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
       employee.name = req.body.name || employee.name;
       employee.department = req.body.department || employee.department;
       employee.designation = req.body.designation || employee.designation;
@@ -72,7 +75,10 @@ export const updateEmployee = async (req, res) => {
         phoneNumber: updatedEmployee.phoneNumber,
         role: updatedEmployee.role,
         isActive: updatedEmployee.isActive,
+<<<<<<< HEAD
         profileCompleted: updatedEmployee.profileCompleted,
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
       });
     } else {
       res.status(404).json({ message: 'Employee not found' });

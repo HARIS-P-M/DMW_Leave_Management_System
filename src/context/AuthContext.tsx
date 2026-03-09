@@ -5,7 +5,10 @@ interface AuthContextType {
   user: User | null;
   login: (userData: User) => void;
   logout: () => void;
+<<<<<<< HEAD
   updateUser: (userData: User) => void;
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   isAuthenticated: boolean;
 }
 
@@ -26,11 +29,14 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     localStorage.setItem('user', JSON.stringify(userData));
   };
 
+<<<<<<< HEAD
   const updateUser = (userData: User) => {
     setUser(userData);
     localStorage.setItem('user', JSON.stringify(userData));
   };
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
   const logout = () => {
     setUser(null);
     localStorage.removeItem('user');
@@ -39,7 +45,11 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
   const isAuthenticated = !!user;
 
   return (
+<<<<<<< HEAD
     <AuthContext.Provider value={{ user, login, logout, updateUser, isAuthenticated }}>
+=======
+    <AuthContext.Provider value={{ user, login, logout, isAuthenticated }}>
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
       {children}
     </AuthContext.Provider>
   );

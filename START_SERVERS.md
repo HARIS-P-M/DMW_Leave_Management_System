@@ -1,5 +1,6 @@
 # 🚀 Quick Start Guide
 
+<<<<<<< HEAD
 ## 🎉 New Features Added!
 
 ### Version 2.1 (March 2026)
@@ -17,6 +18,8 @@ npm install nodemailer passport passport-google-oauth20 express-session
 
 ---
 
+=======
+>>>>>>> 5f9489faba5a1ddbf4d3a03b5fa61918b085dc19
 ## Prerequisites
 - MongoDB installed and running
 - Node.js and npm installed
